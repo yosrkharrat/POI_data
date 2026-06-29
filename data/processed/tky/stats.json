@@ -1,0 +1,16 @@
+{
+  "raw_checkins": 573703,
+  "filtered_checkins": 447252,
+  "n_users_after_filter": 2284,
+  "n_pois_after_filter": 7861,
+  "vocab_size": 7861,
+  "train_users": 2284,
+  "val_users": 2284,
+  "test_users": 2284,
+  "train_examples": 354613,
+  "val_examples": 41364,
+  "test_examples": 44319,
+  "avg_seq_len": 195.81961471103327,
+  "min_seq_len": 31,
+  "max_seq_len": 2822
+}
